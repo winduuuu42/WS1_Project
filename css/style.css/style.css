@@ -1,0 +1,392 @@
+/* =================================== */
+/* ==== 1. GLOBAL STYLES ==== */
+/* =================================== */
+
+/* Import your chosen Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;700&display=swap');
+
+/* Font-family examples:
+  font-family: 'Playfair Display', serif;  (for headings and the logo)
+  font-family: 'Montserrat', sans-serif; (for regular body text)
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    line-height: 1.6;
+
+    min-height: 100vh; /* Set body to be AT LEAST the height of the screen */
+    display: flex;      /* Use flexbox */
+    flex-direction: column; /* Stack children (header, main, footer) vertically */
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+a {
+    color: #3a7a6c; /* A sample "wedding green" for links */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* =================================== */
+/* ==== 2. UTILITY STYLES ==== */
+/* =================================== */
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+/* =================================== */
+/* ==== 3. HEADER & NAV (DESKTOP) ==== */
+/* =================================== */
+
+header .container {
+    display: flex;
+    justify-content: center; /* This centers your nav menu */
+    align-items: center;
+    padding: 30px 20px; 
+    position: relative; /* This is new and needed for mobile */
+}
+.mobile-page-title {
+    display: none;
+}
+
+/* =================================== */
+/* ==== 4. PAGE BRANDING (LOGO & H1) ==== */
+/* =================================== */
+
+.page-branding {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px 20px 20px;
+}
+
+/* We moved this rule out of the header */
+.header-logo {
+    width: 175px; /* Your desktop logo size */
+    height: auto;
+    margin-bottom: 10px;
+}
+
+/* We renamed 'header h1' to '.main-title' */
+.main-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin: 10px 0;
+    color: #5d6358;
+}
+
+.main-date {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #888;
+    margin: 0;
+}
+/* THIS IS YOUR NEW LOGO RULE.
+  It controls the size.
+*/
+.header-logo {
+    width: 175px; /* Adjust this value as you like */
+    height: auto;
+    margin-bottom: 10px;
+}
+
+/* Styling for your H1 title */
+.main-title {
+    font-size: 2.5rem;
+    margin: 10px 0;
+    color: #5d6358;
+}
+
+/* DESKTOP: Hide the hamburger button */
+.hamburger-button {
+    display: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 1001;
+}
+
+.hamburger-button .bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: #333;
+    margin: 5px 0;
+    transition: all 0.3s ease-in-out;
+}
+
+/* DESKTOP: Style the horizontal nav */
+#main-nav ul {
+    display: flex; /* Makes the list horizontal */
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#main-nav li {
+    margin: 0 15px; /* Spacing between links */
+}
+
+#main-nav a {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 1rem;
+    color: #555;
+    padding: 10px 0;
+    text-decoration: none;
+}
+
+#main-nav a.active {
+    color: #333;
+    border-bottom: 2px solid #333;
+}
+
+
+/* =================================== */
+/* ==== 4. CONTENT STYLES ==== */
+/* =================================== */
+
+main {
+    padding: 40px 0;
+}
+
+/* Homepage Hero Section */
+.hero {
+    background-color: #f4f4f4;
+    text-align: center;
+    padding: 100px 20px;
+    /* background-image: url('../images/hero-background.jpg'); */
+    background-size: cover;
+    background-position: center;
+}
+.hero h2 {
+    font-size: 4rem;
+    margin: 0;
+}
+.hero p {
+    font-size: 1.2rem;
+}
+
+/* Q&A Page Styles */
+.qa-page h2, .qa-page h3 {
+    text-align: center;
+}
+.qa-page h2 {
+    font-size: 3rem;
+}
+
+.qa-list {
+    max-width: 800px;
+    margin: 40px auto;
+}
+.qa-list dt {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-top: 30px;
+}
+.qa-list dd {
+    margin-left: 0;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.gallery-wrapper {
+    /* 1100px is your default. Try 900px or 800px. */
+    /* A smaller number = more side space. */
+    max-width: 900px; 
+}
+
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Creates the 3 columns */
+    gap: 10px; /* The space between images */
+    padding-bottom: 40px; /* Space at the bottom of the page */
+}
+
+.photo-gallery img {
+    width: 100%;
+    height: auto;
+    
+    /* These two lines make the image a perfect, non-distorted square */
+    aspect-ratio: 1 / 1; /* Forces 1:1 (square) */
+    object-fit: cover; /* Fills the square, cropping if needed */
+}
+
+
+/* =================================== */
+/* ==== 5. FOOTER STYLES ==== */
+/* =================================== */
+
+footer {
+    background-color: #5d6358;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: auto;
+}
+footer p {
+    margin: 5px 0;
+    font-size: 0.8rem;
+}
+.footer-logo {
+    /* Use the same special font as your header */
+    font-family: 'Playfair Display', serif; 
+    
+    /* You can also make it bigger or bolder */
+    font-size: 3rem;
+    font-weight: 700;
+    margin: 0 auto 10px auto; /* Centered, with space below */
+    display: inline-block; /* Allows border to wrap content */
+    padding-bottom: 10px; /* Space between text and line */
+    border-bottom: 1px solid white; /* Your new line! */
+    line-height: 1; /* Helps with border positioning */
+}
+
+
+
+/* =================================== */
+/* ==== 6. MOBILE RESPONSIVE STYLES ==== */
+/* (This section is for 768px and smaller) */
+/* =================================== */
+
+@media (max-width: 768px) {
+    
+    /* 1. MOBILE: This creates the top header bar */
+    header .container {
+        display: flex; /* Makes items go side-by-side */
+        flex-direction: row; /* FORCES horizontal layout */
+        justify-content: flex-start; /* Aligns hamburger to the left */
+        align-items: center; /* Vertically centers items in the bar */
+        height: 60px; /* Fixed height for the top bar */
+        padding: 0 20px;
+        background-color: white;
+        border-bottom: 1px solid #eee;
+    }
+
+    /* 2. MOBILE: Show the hamburger button */
+    .hamburger-button {
+        display: block;
+        margin-top: 0; /* Reset the margin */
+    }
+    
+    /* 3. MOBILE: Show and CENTER the page title */
+    .mobile-page-title {
+        display: block;
+        font-family: 'Playfair Display', serif;
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: #5d6358;
+        
+        /* This is the centering trick */
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    /* 4. MOBILE: Make the logo smaller */
+    .header-logo {
+        width: 120px; 
+    }
+
+    /* NEW: Photo Gallery Mobile Style */
+    .photo-gallery {
+        /* Switches the grid to a single column */
+        grid-template-columns: 1fr;
+    }
+
+    /* 5. MOBILE: Hide the horizontal nav list */
+    #main-nav ul {
+        display: none;
+    }
+
+    /* 6. MOBILE: Define the SLIDE-IN PANEL */
+    #main-nav {
+        position: fixed; 
+        top: 0;
+        left: 0;
+        width: 80%; 
+        height: 100vh; 
+        background-color: white;
+        
+        transform: translateX(-100%); 
+        transition: transform 0.3s ease-in-out;
+        
+        z-index: 1000;
+        box-shadow: 2px 0 10px rgba(0,0,0,0.1); 
+    }
+
+    /* 7. MOBILE: "Active" state for slide-in panel */
+    #main-nav.is-active {
+        transform: translateX(0);
+    }
+    
+    /* 8. MOBILE: Style the list *inside* the panel */
+    #main-nav.is-active ul {
+        display: flex; /* Show the list */
+        flex-direction: column; /* Stack links vertically */
+        align-items: center; 
+        padding-top: 100px; 
+        width: 100%;
+    }
+
+    /* 9. MOBILE: Style the links *inside* the panel */
+    #main-nav.is-active li {
+        margin: 20px 0; 
+    }
+    #main-nav.is-active a {
+        font-size: 1.2rem;
+    }
+
+    /* 10. "X" animation for hamburger */
+    .hamburger-button.is-active {
+        position: fixed; 
+        top: 10px;
+        left: 20px;
+        z-index: 1001; 
+    }
+    .hamburger-button.is-active .bar {
+        background-color: #333; 
+    }
+    .hamburger-button.is-active .bar:nth-child(2) {
+        opacity: 0;
+    }
+    .hamburger-button.is-active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    .hamburger-button.is-active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+}
