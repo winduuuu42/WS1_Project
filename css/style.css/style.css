@@ -5,10 +5,6 @@
 /* Import your chosen Google Font */
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;700&display=swap');
 
-/* Font-family examples:
-  font-family: 'Playfair Display', serif;  (for headings and the logo)
-  font-family: 'Montserrat', sans-serif; (for regular body text)
-*/
 
 * {
     box-sizing: border-box;
@@ -66,10 +62,10 @@ img {
 
 header .container {
     display: flex;
-    justify-content: center; /* This centers your nav menu */
+    justify-content: center; /* This centers nav menu */
     align-items: center;
     padding: 30px 20px; 
-    position: relative; /* This is new and needed for mobile */
+    position: relative; 
 }
 .mobile-page-title {
     display: none;
@@ -87,14 +83,14 @@ header .container {
     padding: 40px 20px 20px 20px;
 }
 
-/* We moved this rule out of the header */
+
 .header-logo {
-    width: 175px; /* Your desktop logo size */
+    width: 175px; 
     height: auto;
     margin-bottom: 10px;
 }
 
-/* We renamed 'header h1' to '.main-title' */
+
 .main-title {
     font-family: 'Playfair Display', serif;
     font-size: 2.5rem;
@@ -110,16 +106,14 @@ header .container {
     color: #888;
     margin: 0;
 }
-/* THIS IS YOUR NEW LOGO RULE.
-  It controls the size.
-*/
+
 .header-logo {
-    width: 175px; /* Adjust this value as you like */
+    width: 175px; 
     height: auto;
     margin-bottom: 10px;
 }
 
-/* Styling for your H1 title */
+
 .main-title {
     font-size: 2.5rem;
     margin: 10px 0;
@@ -186,7 +180,6 @@ main {
     background-color: #f4f4f4;
     text-align: center;
     padding: 100px 20px;
-    /* background-image: url('../images/hero-background.jpg'); */
     background-size: cover;
     background-position: center;
 }
@@ -226,7 +219,7 @@ main {
 .gallery-wrapper {
     /* 1100px is your default. Try 900px or 800px. */
     /* A smaller number = more side space. */
-    max-width: 900px; 
+    max-width: 800px; 
 }
 
 .photo-gallery {
