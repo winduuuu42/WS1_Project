@@ -217,8 +217,6 @@ main {
 }
 
 .gallery-wrapper {
-    /* 1100px is your default. Try 900px or 800px. */
-    /* A smaller number = more side space. */
     max-width: 800px; 
 }
 
@@ -255,16 +253,16 @@ footer p {
     font-size: 0.8rem;
 }
 .footer-logo {
-    /* Use the same special font as your header */
+
     font-family: 'Playfair Display', serif; 
     
-    /* You can also make it bigger or bolder */
+
     font-size: 3rem;
     font-weight: 700;
     margin: 0 auto 10px auto; /* Centered, with space below */
     display: inline-block; /* Allows border to wrap content */
     padding-bottom: 10px; /* Space between text and line */
-    border-bottom: 1px solid white; /* Your new line! */
+    border-bottom: 1px solid white; /* Decorative underline */
     line-height: 1; /* Helps with border positioning */
 }
 
