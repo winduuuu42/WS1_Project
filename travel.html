@@ -3,28 +3,26 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <title>Aljay & Jen's Wedding</title>
+    <title>Hotel Recommendations - Aljay & Jen's Wedding</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Montserrat:wght@400;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap"
       rel="stylesheet"
     />
 
-    <link rel="stylesheet" href="css/style.css/style.css" />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
+
   <body>
     <header>
       <div class="container">
         <button class="hamburger-button" id="hamburger-button">
-          <span class="bar"></span>
-          <span class="bar"></span>
-          <span class="bar"></span>
+          <span class="bar"></span><span class="bar"></span
+          ><span class="bar"></span>
         </button>
-
-        <div class="mobile-page-title">Hotels Recommendations</div>
+        <div class="mobile-page-title">HOTELS</div>
 
         <nav id="main-nav">
           <ul>
@@ -35,6 +33,9 @@
             <li><a href="qa.html">FAQs</a></li>
             <li><a href="rsvp.html">RSVP</a></li>
           </ul>
+          <div class="nav-logo-container">
+            <img src="images/logo.png" alt="A&J" class="nav-logo-mobile" />
+          </div>
         </nav>
       </div>
     </header>
@@ -48,17 +49,104 @@
         </p>
       </section>
 
-      <section class="hero"></section>
+      <section class="container hotel-section">
+        <h2>Hotel Recommendations</h2>
+        <p class="hotel-intro">
+          For your comfort and convenience, we have made the following hotel
+          arrangements. A limited number of rooms have been reserved at a
+          special rate for this occasion.
+        </p>
+
+        <div class="hotel-list">
+          <div class="hotel-card">
+            <div class="hotel-image">
+              <img src="images/hotels/farmhills.jpg" alt="Farm Hills Garden" />
+            </div>
+            <div class="hotel-info">
+              <h3>Farm Hills Garden</h3>
+              <p class="hotel-address">Brgy. Ulat, Tagaytay, Cavite</p>
+              <p class="hotel-phone">(0917) 123-4567</p>
+              <p class="hotel-notes">
+                This is also our wedding venue! We highly recommend staying here
+                for the easiest experience.
+              </p>
+              <a
+                href="https://farmhillsgarden.com/"
+                target="_blank"
+                class="book-button"
+                >Visit Website</a
+              >
+            </div>
+          </div>
+
+          <div class="hotel-card">
+            <div class="hotel-image">
+              <img src="images/hotels/quest.jpg" alt="Quest Hotel Tagaytay" />
+            </div>
+            <div class="hotel-info">
+              <h3>Quest Hotel Tagaytay</h3>
+              <p class="hotel-address">Fora Rotunda, Tagaytay, Cavite</p>
+              <p class="hotel-phone">(046) 419 8788</p>
+              <a
+                href="https://www.guestreservations.com/quest-hotel-tagaytay/booking?gad_campaignid=990032393"
+                target="_blank"
+                class="book-button"
+                >Visit Website</a
+              >
+            </div>
+          </div>
+
+          <div class="hotel-card">
+            <div class="hotel-image">
+              <img src="images/hotels/windy.jpg" alt="Windy Ridge Hotel" />
+            </div>
+            <div class="hotel-info">
+              <h3>Windy Ridge Hotel</h3>
+              <p class="hotel-address">
+                Tagaytay - Calamba Rd, Tagaytay, Cavite
+              </p>
+              <p class="hotel-phone">(046) 413 4353</p>
+              <a
+                href="https://www.agoda.com/the-windy-ridge-hotel_3/hotel/tagaytay-ph.html?site_id=1932648&tag=ce43433d-982c-4203-857e-e0bb79e93fab&gad_campaignid=22020118067&ds=ghRIoY6WcqlotL5N"
+                target="_blank"
+                class="book-button"
+                >Visit Website</a
+              >
+            </div>
+          </div>
+
+          <div class="hotel-card">
+            <div class="hotel-image">
+              <img src="images/hotels/oyo.jpg" alt="OYO Hotel" />
+            </div>
+            <div class="hotel-info">
+              <h3>OYO (Various Locations)</h3>
+              <p class="hotel-address">Tagaytay City</p>
+              <p class="hotel-notes">
+                A budget-friendly option with several locations near the venue.
+              </p>
+              <a
+                href="https://www.oyorooms.com/ph/?utm_adgroup=Brand_SEM_01042024&gad_campaignid=21140971128"
+                target="_blank"
+                class="book-button"
+                >Visit Website</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer>
       <div class="container">
-        <p class="footer-logo">A&J</p>
+        <a href="#" class="footer-logo">A&J</a>
         <p>12.5.2024</p>
         <p>Created by Darwin</p>
       </div>
     </footer>
 
-    <script src="main.js"></script>
+    <div id="menu-overlay"></div>
+
+    <script src="js/main.js"></script>
   </body>
 </html>

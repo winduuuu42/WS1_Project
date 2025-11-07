@@ -3,29 +3,26 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <title>Aljay & Jen's Wedding</title>
+    <title>RSVP - Aljay & Jen's Wedding</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Montserrat:wght@400;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@400;500;700&family=Playfair+Display:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
 
-    <link rel="stylesheet" href="css/style.css/style.css" />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
+
   <body>
     <header>
       <div class="container">
         <button class="hamburger-button" id="hamburger-button">
-          <span class="bar"></span>
-          <span class="bar"></span>
-          <span class="bar"></span>
+          <span class="bar"></span><span class="bar"></span
+          ><span class="bar"></span>
         </button>
-
         <div class="mobile-page-title">RSVP</div>
-
         <nav id="main-nav">
           <ul>
             <li><a href="index.html">Home</a></li>
@@ -35,6 +32,9 @@
             <li><a href="qa.html">FAQs</a></li>
             <li><a href="rsvp.html" class="active">RSVP</a></li>
           </ul>
+          <div class="nav-logo-container">
+            <img src="images/logo.png" alt="A&J" class="nav-logo-mobile" />
+          </div>
         </nav>
       </div>
     </header>
@@ -48,21 +48,57 @@
         </p>
       </section>
 
-      <section class="hero"></section>
+      <section class="container rsvp-section">
+        <h2>RSVP</h2>
+        <p class="rsvp-intro">
+          If you're responding for you and a guest (or your family), you'll be
+          able to RSVP for your entire group.
+        </p>
+
+        <form class="rsvp-form" action="#" method="POST">
+          <div class="form-group">
+            <input
+              type="text"
+              id="full-name"
+              name="full-name"
+              placeholder="Full Name"
+              required
+            />
+          </div>
+
+          <button type="button" id="rsvp-button" class="rsvp-submit-button">
+            Find Your Invitation
+          </button>
+        </form>
+      </section>
     </main>
 
     <footer>
       <div class="container">
-        <p class="footer-logo">A&J</p>
+        <a href="#" class="footer-logo">A&J</a>
         <p>12.5.2024</p>
         <p>Created by Darwin</p>
       </div>
     </footer>
 
-    <script src="main.js"></script>
+    <div id="rsvp-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-button">&times;</span>
+        <h3>We're Married!</h3>
+        <p>
+          Thank you for thinking of us! Our wedding has already taken place, so
+          the RSVP period is now closed.
+        </p>
+        <img src="images/rsvp/image1.jpg" alt="Wedding Photo" />
+        <p>
+          We hope you can enjoy looking through our photos and story on this
+          site!
+        </p>
+      </div>
+    </div>
+
+    <div id="menu-overlay"></div>
+
+    <script src="js/main.js"></script>
   </body>
 </html>
-
-// HEADER RSVP Aljay & Jen's Wedding If you're responding for you and a guest
-(or your family), you'll be able to RSVP for your entire group. Full Name
-(input) Find Your Invitation (Button)

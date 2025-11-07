@@ -3,29 +3,26 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <title>Aljay & Jen's Wedding</title>
+    <title>FAQs - Aljay & Jen's Wedding</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Montserrat:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@700&display=swap"
       rel="stylesheet"
     />
 
-    <link rel="stylesheet" href="css/style.css/style.css" />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
+
   <body>
     <header>
       <div class="container">
         <button class="hamburger-button" id="hamburger-button">
-          <span class="bar"></span>
-          <span class="bar"></span>
-          <span class="bar"></span>
+          <span class="bar"></span><span class="bar"></span
+          ><span class="bar"></span>
         </button>
-
         <div class="mobile-page-title">FAQs</div>
-
         <nav id="main-nav">
           <ul>
             <li><a href="index.html">Home</a></li>
@@ -35,6 +32,9 @@
             <li><a href="qa.html" class="active">FAQs</a></li>
             <li><a href="rsvp.html">RSVP</a></li>
           </ul>
+          <div class="nav-logo-container">
+            <img src="images/logo.png" alt="A&J" class="nav-logo-mobile" />
+          </div>
         </nav>
       </div>
     </header>
@@ -48,17 +48,104 @@
         </p>
       </section>
 
-      <section class="hero"></section>
+      <section class="container qa-section">
+        <h2>FREQUENTLY ASKED QUESTIONS</h2>
+
+        <div class="qa-item">
+          <h3>HOW TO GET THERE?</h3>
+          <p>
+            Our Wedding will be held at
+            <strong>Farm Hills Garden, Tagaytay Silang Cavite</strong>
+          </p>
+          <p class="qa-links">
+            <a href="https://waze.com/ul/hwdw03pfch" target="_blank">Waze</a>
+            <br />
+            <a
+              href="https://maps.app.goo.gl/4qXpTFwD98s7w2sKA?g_st=com.google.maps.preview.copy"
+              target="_blank"
+              >Google Map</a
+            >
+          </p>
+          <img
+            src="images/qa/farmhills.png"
+            alt="Farm Hills Garden Logo"
+            class="qa-image-large"
+          />
+        </div>
+
+        <div class="qa-item">
+          <h3>WHAT’S THE VIBE? ANY DRESS CODE I SHOULD KNOW ABOUT?</h3>
+          <p>
+            Please! NO jeans :). We’re going for formal/semi-formal attire to
+            keep the day classy but fun! Here’s a color palette guide by role so
+            everyone looks coordinated:
+          </p>
+          <img
+            src="images/qa/Guests.png"
+            alt="Attire Color Palette"
+            class="qa-image-full"
+          />
+        </div>
+
+        <div class="qa-item">
+          <h3>CAN I BRING PLUS 1?</h3>
+          <p>
+            <strong>Nope</strong>, this one’s all about you joining us solo!
+          </p>
+        </div>
+
+        <div class="qa-item">
+          <h3>IS THIS A KID-FREE CELEBRATION?</h3>
+          <p>
+            <strong>Yes</strong>, we’re keeping it adults-only for a relaxed
+            vibe.
+          </p>
+        </div>
+
+        <div class="qa-item">
+          <h3>WHERE DO I PARK (IF I'M DRIVING)?</h3>
+          <p>
+            There’s <strong>parking right at the venue</strong>, so no stress
+            about finding a spot.
+          </p>
+        </div>
+
+        <div class="qa-item">
+          <h3>WILL THERE BE FOOD AND DRINKS?</h3>
+          <p>
+            <strong><em>Absolutely!</em></strong> Come
+            <strong>hungry</strong> and <strong>ready</strong> to celebrate.
+          </p>
+        </div>
+
+        <div class="qa-item">
+          <h3>CAN I SEND MY GIFT IN ADVANCE?</h3>
+          <p>
+            Yes! Click <a href="#">here</a> to see ways to send. Thank you so
+            much for thinking of us.
+          </p>
+        </div>
+
+        <div class="qa-item">
+          <h3>WHO’S THE GO-TO FOR ANY LAST-MINUTE QUESTIONS?</h3>
+          <p>
+            Reach out to <a href="#">Darwin</a> at
+            <strong><em>0912345678</em></strong> with anything you need!
+          </p>
+        </div>
+      </section>
     </main>
 
     <footer>
       <div class="container">
-        <p class="footer-logo">A&J</p>
+        <a href="#" class="footer-logo">A&J</a>
         <p>12.5.2024</p>
         <p>Created by Darwin</p>
       </div>
     </footer>
 
-    <script src="main.js"></script>
+    <div id="menu-overlay"></div>
+
+    <script src="js/main.js"></script>
   </body>
 </html>
